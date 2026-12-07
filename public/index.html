@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>کوتاه‌کننده لینک</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <span class="eyebrow">NODE.JS + EXPRESS</span>
+        <h1>لینک‌هات رو کوتاه کن</h1>
+        <p>آدرس طولانی‌ات رو وارد کن و در چند ثانیه یک لینک کوتاه بساز.</p>
+      </section>
+
+      <section class="panel">
+        <form id="shorten-form">
+          <label for="url-input">آدرس اصلی</label>
+          <div class="input-row">
+            <input
+              id="url-input"
+              type="url"
+              placeholder="https://example.com/your/long/url"
+              required
+            />
+            <button type="submit" id="submit-button">کوتاه کن</button>
+          </div>
+        </form>
+        <p id="message" class="message" role="status"></p>
+        <div id="result" class="result hidden">
+          <div>
+            <span class="result-label">لینک کوتاه شما</span>
+            <a
+              id="short-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            ></a>
+          </div>
+          <button id="copy-button" class="secondary-button" type="button">
+            کپی لینک
+          </button>
+        </div>
+      </section>
+
+      <section class="links-section">
+        <div class="section-heading">
+          <div>
+            <h2>لینک‌های ساخته‌شده</h2>
+            <p>آمار کلیک‌ها به‌صورت خودکار ثبت می‌شود.</p>
+          </div>
+          <button
+            id="refresh-button"
+            class="refresh-button"
+            type="button"
+            aria-label="به‌روزرسانی"
+          >
+            ↻
+          </button>
+        </div>
+        <div id="links-list" class="links-list">
+          <p class="empty-state">در حال بارگذاری...</p>
+        </div>
+      </section>
+      <footer>ساخته‌شده با Node.js و Express</footer>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
