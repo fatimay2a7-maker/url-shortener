@@ -24,7 +24,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open https://url-shortener-in7c.onrender.com
 
 For production-style start:
 
